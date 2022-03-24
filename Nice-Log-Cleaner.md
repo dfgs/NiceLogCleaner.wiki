@@ -4,7 +4,7 @@ La rotation des logs sur les produits Nice Engage présente quelques défauts. A
 
 Le script NiceLogCleaner automatise le nettoyage des archives obsoletes, suel le dernier jeu d'archive est conservé. Les vielles archives sont déplacées dans un dossier de backup
 
-# Utilisation
+# Paramètres
 
 Le script est écrit en powershell, il est donc facilement transportable (par mail par ex). Il suffit de le copier sur le serveur Nice de son choix. Il faut alors ouvrir une commande powershell dans le dossier d'installation.
 
@@ -22,4 +22,20 @@ Les paramètres entre crochets sont optionels:
 4. Confirm: Permet de confirmer le déplacement de chaque archive
 5. Debug: Affiche les logs de l'outils lors de l'execution
 
+# Exemples d'utilisation
 
+Vérifier les fichiers qui seront déplacés (sans modification sur le serveur)
+
+> .\CleanLogs.ps1 -WhatIf
+
+Déplacer les archives du dossier ***D:\Program Files\Nice Systems\Logs*** vers ***D:\Backup\Logs***
+
+> .\CleanLogs.ps1
+
+Déplacer les archives vers un emplacement alternatif
+
+> .\CleanLogs.ps1 -BackupFolder C:\Backup
+
+Déplacer les archives si les logiciels Nice n'ont pas été installés sur la partition par défaut
+
+> .\CleanLogs.ps1 -NiceLogFolder E:\Program Files\Nice Systems\Logs
