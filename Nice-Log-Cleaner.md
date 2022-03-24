@@ -1,6 +1,3 @@
-# Nice Log Cleaner
-
-
 # Introduction
 
 La rotation des logs sur les produits Nice Engage présente quelques défauts. A chaque redémarrage un nouveau jeu d'archive est crée, et n'est jamais supprimé. Au fils des ans et des redémarrages, la partition des logs se rempli.
