@@ -2,11 +2,13 @@
 
 La rotation des logs sur les produits Nice Engage présente quelques défauts. A chaque redémarrage un nouveau jeu d'archive est crée, et n'est jamais supprimé. Au fils des ans et des redémarrages, la partition des logs se rempli.
 
-Le script NiceLogCleaner automatise le nettoyage des archives obsoletes, suel le dernier jeu d'archive est conservé. Les vielles archives sont déplacées dans un dossier de backup
+Le script NiceLogCleaner automatise le nettoyage des archives obsoletes, seul le dernier jeu d'archive est conservé. Les vieilles archives sont déplacées dans un dossier de backup
+
+Le script est écrit en powershell, il est donc facilement transportable (par mail par ex). Il suffit de le copier sur le serveur Nice de son choix.
 
 # Paramètres
 
-Le script est écrit en powershell, il est donc facilement transportable (par mail par ex). Il suffit de le copier sur le serveur Nice de son choix. Il faut alors ouvrir une commande powershell dans le dossier d'installation.
+Il faut ouvrir une commande powershell dans le dossier d'installation.
 
 La commande ci dessous permet d'afficher l'aide, et les différents paramètres disponibles:
 
