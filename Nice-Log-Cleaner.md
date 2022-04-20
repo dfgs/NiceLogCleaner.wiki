@@ -16,13 +16,14 @@ La commande ci dessous permet d'afficher l'aide, et les différents paramètres 
 
 Les paramètres entre crochets sont optionels:
 
-> CleanLogs.ps1 [-NiceLogFolder ***Chemin du dossier des logs***] [-BackupFolder ***Chemin du dossier de backup***] [-WhatIf] [-Confirm] [-Debug]
+> CleanLogs.ps1 [-NiceLogFolder ***Chemin du dossier des logs***] [-BackupFolder ***Chemin du dossier de backup***] [-NumberOfArchivesToKeep ***Nombre de dossiers d'archive à conserver***] [-WhatIf] [-Confirm] [-Debug]
 
 1. NiceLogFolder: Le dossier des logs Nice. La valeur par défaut est ***D:\Program Files\Nice Systems\Logs***
 2. BackupFolder: Le dossier où seront déplacées les vielles archives. La valeur par défaut est ***D:\Backup\Logs***
-3. WhatIf: Permet de tester le script. Un message indique les actions qui seront réalisées sans modifier les fichier
-4. Confirm: Permet de confirmer le déplacement de chaque archive
-5. Debug: Affiche les logs de l'outils lors de l'execution
+3. NumberOfArchivesToKeep: Le nombre de dossiers d'archive à conserver. La valeur par défaut est ***2***
+4. WhatIf: Permet de tester le script. Un message indique les actions qui seront réalisées sans modifier les fichier
+5. Confirm: Permet de confirmer le déplacement de chaque archive
+6. Debug: Affiche les logs de l'outils lors de l'execution
 
 # Exemples d'utilisation
 
